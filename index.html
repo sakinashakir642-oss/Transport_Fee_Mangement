@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAST Transport · Fee Payment System</title>
+  <meta name="description" content="Campus Transport Fee Payment System — students pay online, the transport office manages routes and fees, bus staff validate passes. All payments are simulated.">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app"><p style="padding:2rem">Loading…</p></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:2rem">This system needs JavaScript enabled.</p></noscript>
+
+  <!-- Core: business logic (no UI). Also runs in Node for automated tests. -->
+  <script src="js/core/crypto.js"></script>
+  <script src="js/core/util.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/gateway.js"></script>
+  <script src="js/core/services-auth.js"></script>
+  <script src="js/core/services-catalog.js"></script>
+  <script src="js/core/services-payments.js"></script>
+  <script src="js/core/services-passes.js"></script>
+  <script src="js/core/services-reports.js"></script>
+  <script src="js/core/app.js"></script>
+  <script src="js/tests/test-suite.js"></script>
+
+  <!-- UI -->
+  <script src="js/ui/ui-core.js"></script>
+  <script src="js/ui/views-auth.js"></script>
+  <script src="js/ui/views-student.js"></script>
+  <script src="js/ui/views-office.js"></script>
+  <script src="js/ui/views-staff.js"></script>
+  <script src="js/ui/views-dev.js"></script>
+  <script src="js/ui/main.js"></script>
+</body>
+</html>
